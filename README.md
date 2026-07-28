@@ -12,3 +12,10 @@ Created by Tim Marinov.
 1.  Put this folder in `ComfyUI/custom_nodes`.
 2.  Add your API Key to `config.json`.
 3.  Restart ComfyUI.
+
+## License
+
+GPL-3.0. Contains code derived from
+[ComfyUI-VideoHelperSuite](https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite)
+(GPL-3.0) — in `nodes/vhs_nodes.py` and in the frontend widget code in
+`js/vhs_tim.js`.
